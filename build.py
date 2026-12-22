@@ -447,7 +447,8 @@ function renderLine(){
     h += `</tr>`;
   }
   document.getElementById("line").innerHTML = h + "</tbody>";
-  let fn = `Top ${c.pool_size} free agents by PPG, weighted by games played. Forwards ${Math.round(c.own_floor.C*100)}%+ owned, D ${Math.round(c.own_floor.D*100)}%+, goalies any. Min GP: ${c.min_gp.season} Season, ${c.min_gp.l30} Last 30 and Last 14.`;
+  const gRank = (c.pool_rank && c.pool_rank.G === "total") ? "total fantasy points" : "PPG";
+  let fn = `Skater line: top ${c.pool_size} free agents by PPG. Goalie line: top ${c.pool_size} free agents by ${gRank}. Both weighted by games played. Forwards ${Math.round(c.own_floor.C*100)}%+ owned, D ${Math.round(c.own_floor.D*100)}%+, goalies any. Min GP: ${c.min_gp.season} Season, ${c.min_gp.l30} Last 30 and Last 14.`;
   if (anyEarly) fn += ` * Early season: Season min lowered to ${c.early_min_gp} GP.`;
   if (anyShort) fn += ` (n) = only n free agents qualified.`;
   document.getElementById("line-fn").textContent = fn;

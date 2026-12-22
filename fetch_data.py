@@ -50,6 +50,11 @@ OWN_FLOOR = {"C": 0.20, "LW": 0.20, "RW": 0.20, "FWD": 0.20, "D": 0.33, "G": 0.0
 MIN_GP = {"season": 10, "l30": 3, "l14": 3}
 EARLY_SEASON_MIN_GP = 3
 POOL_SIZE = 5
+# How each position's replacement pool is ranked before taking the top POOL_SIZE.
+# "ppg" = fantasy points per game, "total" = total fantasy points in the window.
+# Goalies rank by total so the pool reflects goalies who actually get starts,
+# not backups with a few hot games (decided 2026-12-22).
+POOL_RANK = {"C": "ppg", "LW": "ppg", "RW": "ppg", "FWD": "ppg", "D": "ppg", "G": "total"}
 SMALL_SAMPLE_STARTS = 5
 REPLACE_PTS = -50
 TREND_PCT = 0.15
@@ -501,7 +506,8 @@ def main():
             if w == "season" and len(qual) < POOL_SIZE:
                 min_gp, early = EARLY_SEASON_MIN_GP, True
                 qual = [r for r in rows_ if r["own"] >= floor and r["gp"] >= min_gp]
-            pool = sorted(qual, key=lambda r: r["ppg"], reverse=True)[:POOL_SIZE]
+            rank = POOL_RANK[bpos]
+            pool = sorted(qual, key=lambda r: (r[rank], r["ppg"]), reverse=True)[:POOL_SIZE]
             gp_sum = sum(r["gp"] for r in pool)
             baselines[w][bpos] = {
                 "ppg": (sum(r["total"] for r in pool) / gp_sum) if gp_sum else None,
@@ -509,6 +515,7 @@ def main():
                 "min_gp": min_gp,
                 "floor": floor,
                 "early": early,
+                "rank": rank,
                 "members": [r["key"] for r in pool],
             }
 
@@ -670,7 +677,7 @@ def main():
         "season": SEASON_LABEL,
         "config": {
             "own_floor": OWN_FLOOR, "min_gp": MIN_GP, "early_min_gp": EARLY_SEASON_MIN_GP,
-            "pool_size": POOL_SIZE, "small_sample": SMALL_SAMPLE_STARTS,
+            "pool_size": POOL_SIZE, "pool_rank": POOL_RANK, "small_sample": SMALL_SAMPLE_STARTS,
             "replace_pts": REPLACE_PTS, "trend_pct": TREND_PCT,
             "skater_weights": SKATER_WEIGHTS, "goalie_weights": GOALIE_WEIGHTS,
         },

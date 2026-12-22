@@ -1,4 +1,4 @@
-# td-my-team SPEC (v1.3, 2026-11-09)
+# td-my-team SPEC (v1.4, 2026-12-22)
 
 Personal fantasy hockey analysis for Marz's Type Disgusting team ("Soft Dump in Corner").
 Masthead: **The Morning Soft Dump**
@@ -105,11 +105,13 @@ Windows: Season, L30, L14.
 | Min GP, Season | 10 | 10 | 10 |
 | Min GP, L30 | 3 | 3 | 3 |
 | Min GP, L14 | 3 | 3 | 3 |
-| Pool | Top 5 by PPG | Top 5 by PPG | Top 5 by PPG |
+| Pool | Top 5 by PPG | Top 5 by PPG | **Top 5 by total FP** (changed 2026-12-22) |
 
 - Early-season fallback: if fewer than 5 qualify on Season, Season min GP drops to 3 and the baseline is labeled "EARLY SEASON".
 - If any pool still has fewer than 5, use those that qualify and show the count.
 - Baseline PPG = GP-weighted: sum of Fan Pts totals / sum of GP.
+- Goalie ranking by total FP (not PPG) keeps hot backups with 3 or 4 starts from inflating the line; the pool reflects goalies who actually get starts. Ties broken by PPG. Set in `POOL_RANK` in `fetch_data.py`. The line itself is still PPG (GP-weighted), so comparisons and flags are unchanged in form.
+- In short windows (L14) every qualified goalie has 3 to 4 GP, so ranking by total and by PPG usually pick the same pool.
 
 ## 7. Comparisons
 
