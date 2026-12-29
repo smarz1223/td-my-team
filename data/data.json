@@ -1,6 +1,6 @@
 {
- "generated_utc": "2026-12-29T16:20:31+00:00",
- "generated_et": "2026-12-29 12:20",
+ "generated_utc": "2026-12-29T18:59:39+00:00",
+ "generated_et": "2026-12-29 14:59",
  "pull_date": "2026-12-29",
  "source": "published Google Sheet",
  "team_name": "Soft Dump in Corner",
@@ -2423,7 +2423,7 @@
     "G"
    ],
    "group": "G",
-   "tag": "DTD",
+   "tag": null,
    "status": "Active",
    "forme": {
     "gp": 26.0,
@@ -3321,7 +3321,7 @@
     "D"
    ],
    "group": "D",
-   "tag": "DTD",
+   "tag": "O",
    "status": "Cut",
    "forme": {
     "gp": 2.0,
@@ -3778,7 +3778,7 @@
       "LW"
      ],
      "tag": null,
-     "own": 0.24,
+     "own": 0.25,
      "gp": 14.0,
      "ppg": 17.04,
      "total": 238.56,
@@ -4194,7 +4194,7 @@
       "LW"
      ],
      "tag": null,
-     "own": 0.18,
+     "own": 0.17,
      "gp": 31.0,
      "ppg": 13.96,
      "total": 432.76000000000005,
@@ -4300,7 +4300,7 @@
      "pos": [
       "C"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.49,
      "gp": 35.0,
      "ppg": 13.33,
@@ -4552,7 +4552,7 @@
       "LW"
      ],
      "tag": null,
-     "own": 0.24,
+     "own": 0.25,
      "gp": 14.0,
      "ppg": 17.04,
      "total": 238.56,
@@ -4662,7 +4662,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.62,
+     "own": 0.61,
      "gp": 41.0,
      "ppg": 16.24,
      "total": 665.8399999999999,
@@ -4900,33 +4900,6 @@
      "upgrade": null
     },
     {
-     "key": "will cuylle|F",
-     "name": "Will Cuylle",
-     "team": "NYR",
-     "pos": [
-      "LW",
-      "RW"
-     ],
-     "tag": null,
-     "own": 0.53,
-     "gp": 39.0,
-     "ppg": 14.52,
-     "total": 566.28,
-     "stats": {
-      "G": 0.33,
-      "A": 0.23,
-      "+/-": -0.09,
-      "PIM": 1.08,
-      "PPP": 0.08,
-      "SOG": 2.31,
-      "TOI": 16.983333333333334
-     },
-     "gap": -3.6760256410256424,
-     "pool": false,
-     "excluded": [],
-     "upgrade": null
-    },
-    {
      "key": "william eklund|F",
      "name": "William Eklund",
      "team": "OTT",
@@ -4991,7 +4964,7 @@
       "LW"
      ],
      "tag": null,
-     "own": 0.18,
+     "own": 0.17,
      "gp": 31.0,
      "ppg": 13.96,
      "total": 432.76000000000005,
@@ -5065,6 +5038,35 @@
      "gap": -4.436025641025642,
      "pool": false,
      "excluded": [],
+     "upgrade": null
+    },
+    {
+     "key": "simon holmstrom|F",
+     "name": "Simon Holmstrom",
+     "team": "NYI",
+     "pos": [
+      "LW",
+      "RW"
+     ],
+     "tag": null,
+     "own": 0.14,
+     "gp": 39.0,
+     "ppg": 13.63,
+     "total": 531.57,
+     "stats": {
+      "G": 0.33,
+      "A": 0.33,
+      "+/-": 0.13,
+      "PIM": 0.21,
+      "PPP": 0.1,
+      "SOG": 1.85,
+      "TOI": 18.466666666666665
+     },
+     "gap": -4.566025641025641,
+     "pool": false,
+     "excluded": [
+      "under 20% owned"
+     ],
      "upgrade": null
     }
    ],
@@ -5196,7 +5198,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.32,
+     "own": 0.33,
      "gp": 36.0,
      "ppg": 16.63,
      "total": 598.68,
@@ -5286,7 +5288,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.62,
+     "own": 0.61,
      "gp": 41.0,
      "ppg": 16.24,
      "total": 665.8399999999999,
@@ -5438,33 +5440,6 @@
       "TOI": 17.183333333333334
      },
      "gap": -2.4336516853932597,
-     "pool": false,
-     "excluded": [],
-     "upgrade": null
-    },
-    {
-     "key": "will cuylle|F",
-     "name": "Will Cuylle",
-     "team": "NYR",
-     "pos": [
-      "LW",
-      "RW"
-     ],
-     "tag": null,
-     "own": 0.53,
-     "gp": 39.0,
-     "ppg": 14.52,
-     "total": 566.28,
-     "stats": {
-      "G": 0.33,
-      "A": 0.23,
-      "+/-": -0.09,
-      "PIM": 1.08,
-      "PPP": 0.08,
-      "SOG": 2.31,
-      "TOI": 16.983333333333334
-     },
-     "gap": -2.92365168539326,
      "pool": false,
      "excluded": [],
      "upgrade": null
@@ -5645,7 +5620,7 @@
      "pos": [
       "RW"
      ],
-     "tag": "DTD",
+     "tag": "O",
      "own": 0.31,
      "gp": 23.0,
      "ppg": 13.59,
@@ -5700,7 +5675,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.81,
+     "own": 0.8,
      "gp": 35.0,
      "ppg": 13.4,
      "total": 469.0,
@@ -5774,6 +5749,33 @@
      "excluded": [
       "under 20% owned"
      ],
+     "upgrade": null
+    },
+    {
+     "key": "mathew barzal|F",
+     "name": "Mathew Barzal",
+     "team": "NYI",
+     "pos": [
+      "C",
+      "RW"
+     ],
+     "tag": null,
+     "own": 0.59,
+     "gp": 21.0,
+     "ppg": 13.26,
+     "total": 278.46,
+     "stats": {
+      "G": 0.19,
+      "A": 0.48,
+      "+/-": 0.0,
+      "PIM": 0.1,
+      "PPP": 0.14,
+      "SOG": 2.33,
+      "TOI": 18.3
+     },
+     "gap": -4.18365168539326,
+     "pool": false,
+     "excluded": [],
      "upgrade": null
     }
    ],
@@ -6365,8 +6367,8 @@
      "pos": [
       "D"
      ],
-     "tag": "DTD",
-     "own": 0.25,
+     "tag": "O",
+     "own": 0.24,
      "gp": 38.0,
      "ppg": 10.65,
      "total": 404.7,
@@ -6504,7 +6506,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.39,
+     "own": 0.38,
      "gp": 15.0,
      "ppg": 23.933333333333334,
      "total": 359.0,
@@ -6532,7 +6534,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.23,
+     "own": 0.22,
      "gp": 13.0,
      "ppg": 23.46153846153846,
      "total": 305.0,
@@ -6615,7 +6617,7 @@
      "pos": [
       "G"
      ],
-     "tag": "IR",
+     "tag": null,
      "own": 0.14,
      "gp": 16.0,
      "ppg": 20.75,
@@ -6644,7 +6646,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.26,
+     "own": 0.25,
      "gp": 21.0,
      "ppg": 19.80952380952381,
      "total": 416.0,
@@ -6672,7 +6674,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.06,
+     "own": 0.07,
      "gp": 12.0,
      "ppg": 19.5,
      "total": 234.0,
@@ -6840,7 +6842,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.46,
+     "own": 0.47,
      "gp": 23.0,
      "ppg": 17.956521739130434,
      "total": 413.0,
@@ -6868,7 +6870,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.12,
+     "own": 0.11,
      "gp": 15.0,
      "ppg": 17.866666666666667,
      "total": 268.0,
@@ -6893,7 +6895,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.15,
+     "own": 0.14,
      "gp": 16.0,
      "ppg": 17.6875,
      "total": 283.0,
@@ -6993,7 +6995,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.55,
+     "own": 0.56,
      "gp": 16.0,
      "ppg": 15.5625,
      "total": 249.0,
@@ -7018,7 +7020,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.1,
+     "own": 0.09,
      "gp": 16.0,
      "ppg": 15.4375,
      "total": 247.0,
@@ -7067,7 +7069,7 @@
      "pos": [
       "G"
      ],
-     "tag": "DTD",
+     "tag": "O",
      "own": 0.08,
      "gp": 17.0,
      "ppg": 14.117647058823529,
@@ -7381,7 +7383,7 @@
       "LW"
      ],
      "tag": null,
-     "own": 0.24,
+     "own": 0.25,
      "gp": 14.0,
      "ppg": 17.04,
      "total": 238.56,
@@ -7497,7 +7499,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.32,
+     "own": 0.33,
      "gp": 36.0,
      "ppg": 16.63,
      "total": 598.68,
@@ -7587,7 +7589,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.62,
+     "own": 0.61,
      "gp": 41.0,
      "ppg": 16.24,
      "total": 665.8399999999999,
@@ -7910,33 +7912,6 @@
      "upgrade": null
     },
     {
-     "key": "will cuylle|F",
-     "name": "Will Cuylle",
-     "team": "NYR",
-     "pos": [
-      "LW",
-      "RW"
-     ],
-     "tag": null,
-     "own": 0.53,
-     "gp": 39.0,
-     "ppg": 14.52,
-     "total": 566.28,
-     "stats": {
-      "G": 0.33,
-      "A": 0.23,
-      "+/-": -0.09,
-      "PIM": 1.08,
-      "PPP": 0.08,
-      "SOG": 2.31,
-      "TOI": 16.983333333333334
-     },
-     "gap": -4.119085714285717,
-     "pool": false,
-     "excluded": [],
-     "upgrade": null
-    },
-    {
      "key": "marc mclaughlin|F",
      "name": "Marc McLaughlin",
      "team": "NJ",
@@ -8163,7 +8138,7 @@
       "LW"
      ],
      "tag": null,
-     "own": 0.18,
+     "own": 0.17,
      "gp": 31.0,
      "ppg": 13.96,
      "total": 432.76000000000005,
@@ -8327,7 +8302,7 @@
      "pos": [
       "RW"
      ],
-     "tag": "DTD",
+     "tag": "O",
      "own": 0.31,
      "gp": 23.0,
      "ppg": 13.59,
@@ -8382,7 +8357,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.81,
+     "own": 0.8,
      "gp": 35.0,
      "ppg": 13.4,
      "total": 469.0,
@@ -8462,7 +8437,7 @@
      "pos": [
       "C"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.49,
      "gp": 35.0,
      "ppg": 13.33,
@@ -8666,7 +8641,7 @@
       "C",
       "RW"
      ],
-     "tag": "O",
+     "tag": "IR",
      "own": 0.05,
      "gp": 11.0,
      "ppg": 19.13,
@@ -9074,7 +9049,7 @@
      "pos": [
       "C"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.49,
      "gp": 11.0,
      "ppg": 14.8,
@@ -9474,33 +9449,6 @@
      "upgrade": null
     },
     {
-     "key": "will cuylle|F",
-     "name": "Will Cuylle",
-     "team": "NYR",
-     "pos": [
-      "LW",
-      "RW"
-     ],
-     "tag": null,
-     "own": 0.53,
-     "gp": 13.0,
-     "ppg": 18.87,
-     "total": 245.31,
-     "stats": {
-      "G": 0.54,
-      "A": 0.31,
-      "+/-": -0.07,
-      "PIM": 1.08,
-      "PPP": 0.08,
-      "SOG": 2.46,
-      "TOI": 17.216666666666665
-     },
-     "gap": -3.023870967741935,
-     "pool": false,
-     "excluded": [],
-     "upgrade": null
-    },
-    {
      "key": "ilya protas|F",
      "name": "Ilya Protas",
      "team": "WSH",
@@ -9676,7 +9624,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.09,
+     "own": 0.1,
      "gp": 7.0,
      "ppg": 17.09,
      "total": 119.63,
@@ -9760,7 +9708,7 @@
      "pos": [
       "LW"
      ],
-     "tag": null,
+     "tag": "NA",
      "own": 0.0,
      "gp": 1.0,
      "ppg": 17.0,
@@ -9930,7 +9878,7 @@
       "LW",
       "RW"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.01,
      "gp": 11.0,
      "ppg": 15.37,
@@ -9979,6 +9927,35 @@
       "under 20% owned"
      ],
      "upgrade": null
+    },
+    {
+     "key": "justin hryckowian|F",
+     "name": "Justin Hryckowian",
+     "team": "DAL",
+     "pos": [
+      "C",
+      "LW"
+     ],
+     "tag": null,
+     "own": 0.06,
+     "gp": 11.0,
+     "ppg": 15.15,
+     "total": 166.65,
+     "stats": {
+      "G": 0.18,
+      "A": 0.64,
+      "+/-": 0.45,
+      "PIM": 0.0,
+      "PPP": 0.18,
+      "SOG": 1.45,
+      "TOI": 17.083333333333332
+     },
+     "gap": -6.743870967741936,
+     "pool": false,
+     "excluded": [
+      "under 20% owned"
+     ],
+     "upgrade": null
     }
    ],
    "RW": [
@@ -10020,7 +9997,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.41,
+     "own": 0.42,
      "gp": 13.0,
      "ppg": 22.32,
      "total": 290.16,
@@ -10079,7 +10056,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.32,
+     "own": 0.33,
      "gp": 12.0,
      "ppg": 20.88,
      "total": 250.56,
@@ -10138,7 +10115,7 @@
       "C",
       "RW"
      ],
-     "tag": "O",
+     "tag": "IR",
      "own": 0.05,
      "gp": 11.0,
      "ppg": 19.13,
@@ -10216,36 +10193,6 @@
      "upgrade": {
       "over": "Nick Schmaltz",
       "gain": 8.14
-     }
-    },
-    {
-     "key": "will cuylle|F",
-     "name": "Will Cuylle",
-     "team": "NYR",
-     "pos": [
-      "LW",
-      "RW"
-     ],
-     "tag": null,
-     "own": 0.53,
-     "gp": 13.0,
-     "ppg": 18.87,
-     "total": 245.31,
-     "stats": {
-      "G": 0.54,
-      "A": 0.31,
-      "+/-": -0.07,
-      "PIM": 1.08,
-      "PPP": 0.08,
-      "SOG": 2.46,
-      "TOI": 17.216666666666665
-     },
-     "gap": -3.0768852459016394,
-     "pool": false,
-     "excluded": [],
-     "upgrade": {
-      "over": "Nick Schmaltz",
-      "gain": 8.080000000000002
      }
     },
     {
@@ -10405,7 +10352,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.09,
+     "own": 0.1,
      "gp": 7.0,
      "ppg": 17.09,
      "total": 119.63,
@@ -10612,7 +10559,7 @@
       "LW",
       "RW"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.01,
      "gp": 11.0,
      "ppg": 15.37,
@@ -10713,6 +10660,35 @@
       "TOI": 15.533333333333333
      },
      "gap": -7.22688524590164,
+     "pool": false,
+     "excluded": [
+      "under 20% owned"
+     ],
+     "upgrade": null
+    },
+    {
+     "key": "jonathan marchessault|F",
+     "name": "Jonathan Marchessault",
+     "team": "NSH",
+     "pos": [
+      "LW",
+      "RW"
+     ],
+     "tag": null,
+     "own": 0.07,
+     "gp": 13.0,
+     "ppg": 14.68,
+     "total": 190.84,
+     "stats": {
+      "G": 0.46,
+      "A": 0.08,
+      "+/-": -0.3,
+      "PIM": 0.62,
+      "PPP": 0.31,
+      "SOG": 2.69,
+      "TOI": 15.633333333333333
+     },
+     "gap": -7.266885245901641,
      "pool": false,
      "excluded": [
       "under 20% owned"
@@ -10899,7 +10875,7 @@
       "D"
      ],
      "tag": null,
-     "own": 0.12,
+     "own": 0.11,
      "gp": 13.0,
      "ppg": 14.45,
      "total": 187.85,
@@ -11509,7 +11485,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.39,
+     "own": 0.38,
      "gp": 3.0,
      "ppg": 26.333333333333332,
      "total": 79.0,
@@ -11537,7 +11513,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.55,
+     "own": 0.56,
      "gp": 5.0,
      "ppg": 25.2,
      "total": 126.0,
@@ -11565,7 +11541,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.06,
+     "own": 0.07,
      "gp": 5.0,
      "ppg": 24.2,
      "total": 121.0,
@@ -11592,7 +11568,7 @@
      "pos": [
       "G"
      ],
-     "tag": "IR",
+     "tag": null,
      "own": 0.14,
      "gp": 5.0,
      "ppg": 23.4,
@@ -11733,7 +11709,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.15,
+     "own": 0.14,
      "gp": 8.0,
      "ppg": 21.25,
      "total": 170.0,
@@ -11760,7 +11736,7 @@
      "pos": [
       "G"
      ],
-     "tag": "DTD",
+     "tag": "O",
      "own": 0.08,
      "gp": 8.0,
      "ppg": 19.625,
@@ -11901,7 +11877,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.23,
+     "own": 0.22,
      "gp": 8.0,
      "ppg": 16.5,
      "total": 132.0,
@@ -11957,7 +11933,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.1,
+     "own": 0.09,
      "gp": 8.0,
      "ppg": 16.0,
      "total": 128.0,
@@ -11985,7 +11961,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.26,
+     "own": 0.25,
      "gp": 7.0,
      "ppg": 15.428571428571429,
      "total": 108.0,
@@ -12013,7 +11989,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.46,
+     "own": 0.47,
      "gp": 6.0,
      "ppg": 14.166666666666666,
      "total": 85.0,
@@ -12244,7 +12220,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.41,
+     "own": 0.42,
      "gp": 13.0,
      "ppg": 22.32,
      "total": 290.16,
@@ -12303,7 +12279,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.32,
+     "own": 0.33,
      "gp": 12.0,
      "ppg": 20.88,
      "total": 250.56,
@@ -12420,7 +12396,7 @@
       "C",
       "RW"
      ],
-     "tag": "O",
+     "tag": "IR",
      "own": 0.05,
      "gp": 11.0,
      "ppg": 19.13,
@@ -12527,36 +12503,6 @@
      "upgrade": {
       "over": "Nick Schmaltz",
       "gain": 8.14
-     }
-    },
-    {
-     "key": "will cuylle|F",
-     "name": "Will Cuylle",
-     "team": "NYR",
-     "pos": [
-      "LW",
-      "RW"
-     ],
-     "tag": null,
-     "own": 0.53,
-     "gp": 13.0,
-     "ppg": 18.87,
-     "total": 245.31,
-     "stats": {
-      "G": 0.54,
-      "A": 0.31,
-      "+/-": -0.07,
-      "PIM": 1.08,
-      "PPP": 0.08,
-      "SOG": 2.46,
-      "TOI": 17.216666666666665
-     },
-     "gap": -3.914918032786886,
-     "pool": false,
-     "excluded": [],
-     "upgrade": {
-      "over": "Nick Schmaltz",
-      "gain": 8.080000000000002
      }
     },
     {
@@ -12830,7 +12776,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.09,
+     "own": 0.1,
      "gp": 7.0,
      "ppg": 17.09,
      "total": 119.63,
@@ -12914,7 +12860,7 @@
      "pos": [
       "LW"
      ],
-     "tag": null,
+     "tag": "NA",
      "own": 0.0,
      "gp": 1.0,
      "ppg": 17.0,
@@ -13209,7 +13155,7 @@
       "LW",
       "RW"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.01,
      "gp": 11.0,
      "ppg": 15.37,
@@ -13353,7 +13299,7 @@
      "pos": [
       "C"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.49,
      "gp": 11.0,
      "ppg": 14.8,
@@ -13397,6 +13343,35 @@
       "TOI": 15.533333333333333
      },
      "gap": -8.064918032786887,
+     "pool": false,
+     "excluded": [
+      "under 20% owned"
+     ],
+     "upgrade": null
+    },
+    {
+     "key": "jonathan marchessault|F",
+     "name": "Jonathan Marchessault",
+     "team": "NSH",
+     "pos": [
+      "LW",
+      "RW"
+     ],
+     "tag": null,
+     "own": 0.07,
+     "gp": 13.0,
+     "ppg": 14.68,
+     "total": 190.84,
+     "stats": {
+      "G": 0.46,
+      "A": 0.08,
+      "+/-": -0.3,
+      "PIM": 0.62,
+      "PPP": 0.31,
+      "SOG": 2.69,
+      "TOI": 15.633333333333333
+     },
+     "gap": -8.104918032786887,
      "pool": false,
      "excluded": [
       "under 20% owned"
@@ -13619,7 +13594,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.0,
+     "own": 0.01,
      "gp": 3.0,
      "ppg": 30.95,
      "total": 92.85,
@@ -13817,7 +13792,7 @@
      "pos": [
       "C"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.49,
      "gp": 4.0,
      "ppg": 21.0,
@@ -14344,7 +14319,7 @@
       "LW",
       "RW"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.01,
      "gp": 3.0,
      "ppg": 23.29,
@@ -14609,7 +14584,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.09,
+     "own": 0.1,
      "gp": 5.0,
      "ppg": 18.4,
      "total": 92.0,
@@ -14923,7 +14898,7 @@
      "pos": [
       "LW"
      ],
-     "tag": null,
+     "tag": "NA",
      "own": 0.0,
      "gp": 1.0,
      "ppg": 17.0,
@@ -15042,7 +15017,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.32,
+     "own": 0.33,
      "gp": 5.0,
      "ppg": 36.6,
      "total": 183.0,
@@ -15071,7 +15046,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.41,
+     "own": 0.42,
      "gp": 6.0,
      "ppg": 35.34,
      "total": 212.04000000000002,
@@ -15101,7 +15076,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.0,
+     "own": 0.01,
      "gp": 3.0,
      "ppg": 30.95,
      "total": 92.85,
@@ -15129,7 +15104,7 @@
       "LW",
       "RW"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.01,
      "gp": 3.0,
      "ppg": 23.29,
@@ -15480,7 +15455,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.09,
+     "own": 0.1,
      "gp": 5.0,
      "ppg": 18.4,
      "total": 92.0,
@@ -16511,7 +16486,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.12,
+     "own": 0.11,
      "gp": 1.0,
      "ppg": 40.0,
      "total": 40.0,
@@ -16620,7 +16595,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.15,
+     "own": 0.14,
      "gp": 4.0,
      "ppg": 25.5,
      "total": 102.0,
@@ -16648,7 +16623,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.55,
+     "own": 0.56,
      "gp": 2.0,
      "ppg": 25.0,
      "total": 50.0,
@@ -16675,7 +16650,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.23,
+     "own": 0.22,
      "gp": 4.0,
      "ppg": 24.5,
      "total": 98.0,
@@ -16703,7 +16678,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.06,
+     "own": 0.07,
      "gp": 4.0,
      "ppg": 23.75,
      "total": 95.0,
@@ -16758,7 +16733,7 @@
      "pos": [
       "G"
      ],
-     "tag": "DTD",
+     "tag": "O",
      "own": 0.08,
      "gp": 4.0,
      "ppg": 21.75,
@@ -16787,7 +16762,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.1,
+     "own": 0.09,
      "gp": 5.0,
      "ppg": 20.0,
      "total": 100.0,
@@ -16870,7 +16845,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.39,
+     "own": 0.38,
      "gp": 2.0,
      "ppg": 19.5,
      "total": 39.0,
@@ -17090,7 +17065,7 @@
       "G"
      ],
      "tag": null,
-     "own": 0.26,
+     "own": 0.25,
      "gp": 4.0,
      "ppg": 11.75,
      "total": 47.0,
@@ -17176,7 +17151,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.32,
+     "own": 0.33,
      "gp": 5.0,
      "ppg": 36.6,
      "total": 183.0,
@@ -17205,7 +17180,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.41,
+     "own": 0.42,
      "gp": 6.0,
      "ppg": 35.34,
      "total": 212.04000000000002,
@@ -17264,7 +17239,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.0,
+     "own": 0.01,
      "gp": 3.0,
      "ppg": 30.95,
      "total": 92.85,
@@ -17377,7 +17352,7 @@
       "LW",
       "RW"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.01,
      "gp": 3.0,
      "ppg": 23.29,
@@ -17579,7 +17554,7 @@
      "pos": [
       "C"
      ],
-     "tag": "DTD",
+     "tag": null,
      "own": 0.49,
      "gp": 4.0,
      "ppg": 21.0,
@@ -17927,7 +17902,7 @@
       "RW"
      ],
      "tag": null,
-     "own": 0.09,
+     "own": 0.1,
      "gp": 5.0,
      "ppg": 18.4,
      "total": 92.0,
@@ -18298,7 +18273,7 @@
      "pos": [
       "LW"
      ],
-     "tag": null,
+     "tag": "NA",
      "own": 0.0,
      "gp": 1.0,
      "ppg": 17.0,
